@@ -1,3 +1,5 @@
 {
-  "testkey": "testvalue"
+  "testkey": 34567,
+  "testkey2": "abeceda",
+  "testkey3": -2456
 }
